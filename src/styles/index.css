@@ -9,3 +9,60 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+
+body,
+#root {
+    min-height: 100vh;
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.semaforo {
+    width: 100px;
+    background: #333;
+    padding: 10px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.luz {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #555;
+    box-shadow: 0 0 5px #000;
+}
+
+.rojo-apagado {
+    background: #550000;
+}
+.rojo-encendido {
+    background: #FF0000;
+}
+.amarillo-apagado {
+    background: #555500;
+}
+.amarillo-encendido {
+    background: #FFFF00;
+}
+.verde-apagado {
+    background: #005500;
+}
+.verde-encendido {
+    background: #00FF00;
+}
+.morado-apagado {
+    background: #330033;
+}
+.morado-encendido {
+    background: #800080;
+}
